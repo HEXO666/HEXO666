@@ -17,6 +17,4 @@
 	<a href="./README.md"><img src="https://img.shields.io/badge/README-ENG-blue?color=fab387&labelColor=fab387&style=for-the-badge"></a>
 </div>
 
-<div align="center">
-    <a href="https://user-badge.committers.top/russia/HEXO"><img src="https://user-badge.committers.top/russia/DIMFLIX.svg"></a>
-</div>
+

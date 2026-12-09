@@ -49,7 +49,7 @@ motto:     "Automate the boring. Break the rest."
 
 ### 🔐 Hacking Lab
 
-<a href="https://tryhackme.com/p/h3xos3c">
+<a href="[https://tryhackme.com/p/h3xos3c](https://tryhackme.com/p/h3x0s3c)">
   <img src="https://tryhackme-badges.s3.amazonaws.com/h3xos3c.png" alt="TryHackMe Badge"/>
 </a>
 
